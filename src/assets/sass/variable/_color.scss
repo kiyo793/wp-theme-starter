@@ -1,0 +1,45 @@
+:root {
+  // 基本色
+  --color-white: #fff;
+  --color-black: #000;
+
+  // メインカラー
+  --color-main: #382620;
+
+  // 差し色
+  --color-accent: #f07317;
+
+  // 文字
+  --color-text: #222;
+
+  // 地色
+  --color-ground: #f7f5f2;
+
+  // オーバーレイ
+  --color-overlay: oklch(from black l c h / 50%);
+
+  // ボタン
+  --color-button-text: #fff;
+  --color-button-ground: #222;
+  --color-button-disable: #888;
+
+  // プレースホルダー
+  --color-placeholder: #ccc;
+
+  // フォーム
+  --color-form-text: #222;
+  --color-form-ground: #fff;
+  --color-form-border: var(--color-main);
+  --color-form-checked: var(--color-accent);
+  --color-form-required: var(--color-accent);
+  --color-form-decorate: var(--color-main);
+
+  // ユーザー無効状態
+  --color-invalid: var(--color-accent, Canvas);
+
+  // フォーカス状態
+  --color-focus: var(--color-accent, Canvas);
+
+  // ホバー状態
+  --color-hover: var(--color-accent, Canvas);
+}

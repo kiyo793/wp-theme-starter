@@ -1,0 +1,16 @@
+:root {
+  --z-background: -1;
+  --z-default: 0;
+  --z-foreground: 1;
+  --z-footer: 90;
+  --z-header: 100;
+  --z-floating: 150;
+  --z-navigation: 200;
+  --z-modal: 1000;
+  --z-popup: 1100;
+  --z-tooltip: 1200;
+  --z-overlay: 2000;
+  --z-notification: 9000;
+  --z-loader: 9100;
+  --z-dev-tools: 9999;
+}

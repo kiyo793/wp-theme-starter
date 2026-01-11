@@ -1,0 +1,12 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "yusukehirao.vscode-markuplint",
+    "dbaeumer.vscode-eslint",
+    "stylelint.vscode-stylelint",
+    "streetsidesoftware.code-spell-checker",
+    "bmewburn.vscode-intelephense-client",
+    "valeryanm.vscode-phpsab",
+    "emeraldwalk.runonsave"
+  ]
+}

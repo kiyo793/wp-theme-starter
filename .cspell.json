@@ -1,0 +1,25 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "dictionaryDefinitions": [
+    {
+      "name": "project-words",
+      "path": "./project-words.txt",
+      "addWords": true
+    }
+  ],
+  "dictionaries": ["project-words"],
+  "ignorePaths": [
+    "node_modules",
+    "vendor",
+    "dist",
+    "project-words.txt",
+    ".cspell.json",
+    ".markuplintrc",
+    ".phpcs.xml",
+    ".prettierignore",
+    ".wp-env.json",
+    "package.json",
+    "*.svg"
+  ]
+}

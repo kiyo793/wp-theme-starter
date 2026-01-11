@@ -1,0 +1,21 @@
+/// リニアな変化のclamp関数
+/// @param {Number} $min-size - 最小ビューポート幅時のサイズ値、単位無しpx値
+/// @param {Number} $max-size - 最大ビューポート幅時のサイズ値、単位無しpx値
+/// @param {String} $min-width - 最小ビューポート幅、単位無しpx値
+/// @param {String} $max-width - 最大ビューポート幅、単位無しpx値
+@function clamp-linear(
+  $min-size,
+  $max-size,
+  $min-width: var(--viewport-min, 375),
+  $max-width: var(--viewport-max, 1200)
+) {
+  $rem-ratio: calc(1 / 16);
+  $min: calc(min(#{$min-size}, #{$max-size}) * #{$rem-ratio} * 1rem);
+  $max: calc(max(#{$min-size}, #{$max-size}) * #{$rem-ratio} * 1rem);
+  $slope: calc((#{$max-size} - #{$min-size}) / (#{$max-width} - #{$min-width}));
+  $x: calc(100dvi - #{$min-width} * #{$rem-ratio} * 1rem);
+  $intercept: calc(#{$min-size} * #{$rem-ratio} * 1rem);
+  $val: calc(#{$slope} * #{$x} + #{$intercept});
+
+  @return clamp(#{$min}, #{$val}, #{$max});
+}

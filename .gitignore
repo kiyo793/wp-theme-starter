@@ -1,0 +1,7 @@
+node_modules
+dist
+sftp.json
+.env
+/vendor/
+camp
+src/assets/sass/_trigger.scss

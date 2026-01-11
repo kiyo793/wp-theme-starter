@@ -1,0 +1,64 @@
+html {
+  font-size: calc(var(--font-size-rem) / var(--viewport-min) * 100vi);
+
+  @media screen and (width >= 768px) {
+    font-size: revert;
+  }
+}
+
+body {
+  font-family: var(--font-family);
+  color: var(--color-text);
+  background-color: var(--color-ground);
+
+  &::after {
+    position: fixed;
+    inset: 0;
+    z-index: var(--z-overlay);
+    pointer-events: none;
+    content: '';
+    background-image: url('../../img/overlay@2x.webp');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    mix-blend-mode: multiply;
+  }
+}
+
+dialog {
+  position: fixed;
+  inset: 0;
+  max-inline-size: min(90dvi, var(--viewport-inner) * var(--rem-ratio));
+  max-block-size: 80dvb;
+  overflow: hidden;
+  overscroll-behavior-block: contain;
+  transition-timing-function: ease-out;
+  transition-duration: 300ms;
+  transition-property: display, overlay, opacity;
+  transition-behavior: allow-discrete;
+
+  &::backdrop {
+    background-color: var(--color-overlay);
+    backdrop-filter: blur(4px);
+    transition-timing-function: inherit;
+    transition-duration: inherit;
+    transition-property: opacity;
+  }
+
+  &:modal,
+  &:modal::backdrop {
+    @starting-style {
+      opacity: 0;
+    }
+  }
+
+  &:not(:modal),
+  &:not(:modal)::backdrop {
+    opacity: 0;
+  }
+}
+
+:root:has(:modal),
+:root:has(.is-backface-fixed) {
+  overflow: hidden;
+}

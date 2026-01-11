@@ -1,0 +1,51 @@
+@font-face {
+  font-family: 'Local Noto Sans JP';
+  src: local('Noto Sans JP');
+}
+
+:root {
+  // 日本語
+  --font-family-ja:
+    'dnp-shuei-mgothic-std', 'Local Noto Sans JP', 'Noto Sans JP', sans-serif;
+
+  // 英語
+  --font-family-en: 'helvetica-lt-pro', 'Helvetica Neue', 'Arial', sans-serif;
+
+  // 中国語
+  --font-family-cn:
+    'ah-hakushu-fude-thick-script', 'Hiragino Sans GB', 'Microsoft YaHei',
+    sans-serif;
+
+  // 共通日本語
+  --font-family-common-ja: 'Local Noto Sans JP', 'Noto Sans JP', sans-serif;
+
+  // 共通英語
+  --font-family-common-en: 'Montserrat', 'Helvetica Neue', 'Arial', sans-serif;
+
+  // 比率
+  --font-size-rem: 16;
+  --rem-ratio: calc(1rem / var(--font-size-rem));
+  --em-ratio: calc(1em / var(--font-size-rem));
+
+  // ルートフォント設定
+  --font-family: var(--font-family-ja);
+  --font-size: var(--font-size-16, 16);
+  --line-height: var(--line-height-16-25, 1.6);
+
+  // 文字サイズ
+  --font-size-16: calc(16 * var(--rem-ratio));
+
+  // 行高さ
+  --line-height-16-25: calc(25 / 16);
+}
+
+:root:lang(en),
+body.lang-en {
+  --font-family: var(--font-family-en);
+}
+
+:root:lang(zh),
+:root:lang(cn),
+body.lang-cn {
+  --font-family: var(--font-family-cn);
+}

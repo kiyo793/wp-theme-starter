@@ -1,0 +1,48 @@
+.l-site {
+  display: block grid;
+  grid-template:
+    'contents' 1fr
+    'footer' auto / minmax(0, 1fr);
+  align-items: start;
+  min-block-size: 100dvb;
+  container-type: inline-size;
+}
+
+.l-site__inner {
+}
+
+.l-site__container {
+}
+
+.l-site__header {
+  position: fixed;
+  inset-block-start: 0;
+  inset-inline: 0;
+  z-index: var(--z-header);
+}
+
+.l-site__contents {
+  grid-area: contents;
+}
+
+.l-site__content {
+}
+
+.l-site__content-inline {
+}
+
+.l-site__content-container {
+  display: block grid;
+  grid-template: 'main' / minmax(0, 1fr);
+}
+
+.l-site__main {
+  position: relative;
+  grid-area: main;
+}
+
+.l-site__footer {
+  position: relative;
+  z-index: var(--z-footer);
+  grid-area: footer;
+}

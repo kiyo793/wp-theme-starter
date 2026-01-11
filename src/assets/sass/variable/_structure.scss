@@ -1,0 +1,16 @@
+@use 'global' as *;
+
+:root {
+  // ビューポート
+  --viewport-min: 390; // SPのデザインカンプの横幅
+  --viewport-inner-min: 350; // PCのデザインカンプのインナー幅
+  --viewport-breakpoint: 768; // ブレイクポイントの横幅
+  --viewport-inner: 1240; // PCのデザインカンプのインナー幅
+  --viewport-max: 1440; // PCのデザインカンプの横幅
+  --horizontal-spacing-min: 20; // SPのデザインカンプの水平余白
+  --horizontal-spacing-max: 100; // PCのデザインカンプの水平余白
+  --horizontal-spacing: #{clamp-linear(
+      var(--horizontal-spacing-min),
+      var(--horizontal-spacing-max)
+    )};
+}

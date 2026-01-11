@@ -1,0 +1,18 @@
+.l-section {
+}
+
+.l-section__inner {
+  box-sizing: revert;
+  max-inline-size: calc(var(--viewport-inner-min) * var(--rem-ratio));
+  padding-inline: calc(var(--horizontal-spacing-min) * var(--rem-ratio));
+  margin-inline: auto;
+}
+
+.l-section__container {
+}
+
+.sidebar-post {
+  .l-section__inner {
+    padding-inline: unset;
+  }
+}
